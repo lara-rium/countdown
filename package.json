@@ -9,7 +9,7 @@
     "@fulldecent/nice-checkers-plugin": "^1.3.7",
     "@stylistic/stylelint-config": "^4.0.0",
     "@stylistic/stylelint-plugin": "^5.0.1",
-    "eslint": "^10.1.0",
+    "eslint": "^10.16.0",
     "globals": "^17.4.0",
     "html-validate": "^11.6.2",
     "html-validate-markdown": "^6.0.0",
